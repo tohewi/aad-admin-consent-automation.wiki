@@ -15,6 +15,14 @@ Even harder it is to use ITSM tools to request suitable MS Graph API Access and 
 1. Consent grant shall be possible to limit to a particular permission or set of permissions (GroupMember.Read.All).
 1. Consent grant shall be duty wise segregated and Identity granting grant shall not be able to request or configure API permissions.
 
+# Existing Onboarding Automation process
+## technology
+## functionality
 
-## rerequisites: 
+
+## Prerequisites: 
 If You do want to restrict access to what can be granted and who can perform grants, Premium licensed Azure AD is needed. Consent Policies are part of Premium license offering (per 11/2021).
+
+
+https://docs.microsoft.com/fi-fi/azure/active-directory/manage-apps/manage-app-consent-policies
+https://docs.microsoft.com/en-us/azure/active-directory/roles/custom-consent-permissions
