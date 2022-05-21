@@ -15,17 +15,7 @@ Another problem arises from trying to get automated and manual processes to work
 1. Consent grant shall be possible to limit to a particular API (MS Graph API).
 1. Consent grant shall be possible to limit to a particular permission or set of permissions (GroupMember.Read.All).
 1. Consent grant shall be role wise segregated and Identity granting grant shall not be able to request or configure API permissions or perform any other Azure Application registration related actions.
-
-# Existing Onboarding Automation
-## Process
-## Technology
-## Functionality
-
-# Solution
-## Process
-
-## Prerequisites
-If You do want to restrict access to what can be granted and who can perform grants, Premium licensed Azure AD is needed. Consent Policies are part of Premium license offering (per 11/2021).
+1. Consent grant actions shall be auditable.
 
 # References
 Manage app consent policies - Azure AD | Microsoft Docs
