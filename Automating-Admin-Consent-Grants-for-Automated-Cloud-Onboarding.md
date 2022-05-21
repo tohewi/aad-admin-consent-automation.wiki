@@ -18,19 +18,19 @@ Another problem arises from trying to get automated and manual processes to work
 1. Consent grant actions shall be auditable.
 
 # References
-Manage app consent policies - Azure AD | Microsoft Docs
+- Manage app consent policies - Azure AD | Microsoft Docs
 https://docs.microsoft.com/fi-fi/azure/active-directory/manage-apps/manage-app-consent-policies
-App consent permissions for custom roles in Azure Active Directory | Microsoft Docs
+- App consent permissions for custom roles in Azure Active Directory | Microsoft Docs
 https://docs.microsoft.com/en-us/azure/active-directory/roles/custom-consent-permissions
-Default user permissions - Azure Active Directory | Microsoft Docs
+- Default user permissions - Azure Active Directory | Microsoft Docs
 Supported conditions: https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/manage-app-consent-policies#supported-conditions
 
 ResourceApplication: Common Microsoft Resources in Azure Active Directory | Shawn Tabrizi
 Permissions: Microsoft Graph App and Scope permissions. - matthewdavis111
 
 
-
 # Credits
 Following articles provided me valuable views into how people have approached this problem:
-(Pete Skelly: Grant Admin Consent to Azure AD Apps in Azure Pipelines)[https://peteskelly.com/grant-admin-consent-from-azure-pipelines/]
-(Delegating App Registration Admin Consent permissions in Azure AD)[https://rakhesh.com/azure/delegating-app-registration-admin-consent-permissions-in-azure-ad/] To Rakesh: No, you can't use SPN to automate Admin Consent process.
+- (Pete Skelly: Grant Admin Consent to Azure AD Apps in Azure Pipelines)[https://peteskelly.com/grant-admin-consent-from-azure-pipelines/]
+- (Delegating App Registration Admin Consent permissions in Azure AD)[https://rakhesh.com/azure/delegating-app-registration-admin-consent-permissions-in-azure-ad/] 
+  - To Rakesh: No, you can't use SPN to automate Admin Consent process.
